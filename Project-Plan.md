@@ -15,7 +15,15 @@ Features and work items (Topic R1-2):
 [Steven will put these non-functional requirements to the issues/tasks tab]
 
 ## Functional
-[Carson to complete this using class notes]
+* Allow users to create a new account
+* Allow users to sign into previously created account
+* Allow users to create new projects by providing a project name, description, and project ID
+* Allow users to login to existing projects
+* Save user information, activity, and project information
+* Present information for each hardware set
+* Allow users to check in/out hardware sets (made by either themselves or another user)
+* Create an API to access user/hardware set information in database
+* Encrypt user information
 
 [Steven will put these functional requirements to the issues/tasks tab]
 

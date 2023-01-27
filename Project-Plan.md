@@ -8,10 +8,18 @@ Team expectations (Topic R1-1):
 3. Implementation methodology: For now, we plan to implement the following tools into our program: Python, React.js, MongoDB, PyTest, and either Heruko Cloud Deploy or Google Cloud Platform. We intend to utilize pair programming for all/most of our tasks.
 
 Features and work items (Topic R1-2):
-[work in progress]
+# Features
+## Non-Functional
+[Michael will complete to this]
+
+## Functional
+[Carson to complete this using class notes]
+
+# Initial Work Items
+[@Robert to work in progress]
 
 High-level sketch (Topic R1-3):
-[work in progress]
+[@Ashwin work in progress]
 
 This is the repository we intend to use for the entirety of this project. Our user stories and time estimates will be defined within the issues section of the repository.
 

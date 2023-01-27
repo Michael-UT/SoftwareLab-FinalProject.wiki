@@ -1,7 +1,19 @@
 Welcome to the SoftwareLab-FinalProject wiki (17465)!
 
-This team is comprised of Michael N, Ashwin R, Carson N, Steven S, and Robert C. We plan to meet weekly on Fridays either before or after the lab recitation. Outside of the in-person meetings, we will contact either through text messages or through issue messages on Git.
+This team is comprised of Michael Nguyen, Ashwin Ram, Carson Nguyen, Steven Shan, and Robert Carney We plan to meet weekly on Fridays either before or after the lab recitation. Outside of the in-person meetings, we will contact either through text messages or through issue messages on Git.
+
+Team expectations (Topic R1-1):
+1. We intend to have a sprint velocity of one per week. After ~2 weeks, we will re-evaluate and determine if we need to increase the velocity (ie: to have 2 per week to achieve more, granular goals)
+2. For collaboration, we will use Github for file management/version control, text messages for communication, zoom for online meetings, and our Github repository's issues/wiki to track progress and ongoing tasks.
+3. Implementation methodology: For now, we plan to implement the following tools into our program: Python, React.js, MongoDB, PyTest, and either Heruko Cloud Deploy or Google Cloud Platform. We intend to utilize pair programming for all/most of our tasks.
+
+Features and work items (Topic R1-2):
+[work in progress]
+
+High-level sketch (Topic R1-3):
+[work in progress]
 
 This is the repository we intend to use for the entirety of this project. Our user stories and time estimates will be defined within the issues section of the repository.
 
 For now, we plan to implement the following tools into our program: Python, React.js, MongoDB, PyTest, and either Heruko Cloud Deploy or Google Cloud Platform.
+

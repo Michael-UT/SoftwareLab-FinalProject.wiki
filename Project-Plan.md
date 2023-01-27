@@ -11,15 +11,18 @@ Features and work items (Topic R1-2):
 # Features
 ## Non-Functional
 [Michael will complete to this]
+
 [Steven will put these non-functional requirements to the issues/tasks tab]
 
 ## Functional
 [Carson to complete this using class notes]
+
 [Steven will put these functional requirements to the issues/tasks tab]
 
 # Initial Work Items
 [@Robert to work in progress]
-[Steven will put these initial work requirements to the issues/tasks tab]
+
+[@Steven will put these initial work requirements to the issues/tasks tab]
 
 High-level sketch (Topic R1-3):
 [@Ashwin work in progress]

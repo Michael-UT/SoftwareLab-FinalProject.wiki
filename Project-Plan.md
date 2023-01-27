@@ -28,7 +28,28 @@ Features and work items (Topic R1-2):
 [Steven will put these functional requirements to the issues/tasks tab]
 
 # Initial Work Items
-[@Robert to work in progress]
+## User work items
+* Want to be able to create new user accounts
+* Have my password stored securely in a database
+* Have the capability to create a new project
+* Want to give created projects a unique id, description, and a name
+* Join existing projects in a database
+* Want to be able to view hardware that has been checked out already
+* Want to be able to view the total capacity of hardware
+* Want to be able to view the total availability of hardware
+* Be able to check in hardware that has been checked out
+* Be able to log out of an account
+
+## Developer work items
+* Work on React.js and build simple programs such as a Hello World program
+* Research and work with MongoDB for database manipulation
+* Use Python to write an example to connect and access a database
+* Use Python to write functions that allow the creation of new documents in a database
+* Use Python to write functions that allow checking out, checking in, and viewing quantities of hardware
+* Create a consistent structure for the database and users regarding hardware
+* Store user accounts in a database using MongoDB
+* Use an API to receive user information from the database
+* Write a function to encrypt user passwords using Python
 
 [@Steven will put these initial work requirements to the issues/tasks tab]
 

@@ -9,11 +9,6 @@ Team expectations (Topic R1-1):
 
 Features and work items (Topic R1-2):
 # Features
-## Non-Functional
-[Michael will complete to this]
-
-[Steven will put these non-functional requirements to the issues/tasks tab]
-
 ## Functional
 * Allow users to create a new account
 * Allow users to sign into previously created account
@@ -26,6 +21,15 @@ Features and work items (Topic R1-2):
 * Encrypt user information
 
 [Steven will put these functional requirements to the issues/tasks tab]
+
+## Non-Functional
+* Response time to user requests should be less than 2 seconds on average
+* System should be immediately intuitive to use
+* System development should adhere to all deadlines relevant to the project
+* System should be readily maintainable through effective usage of Git and co-working software
+* System downtime should be less than 1% for each production version release
+
+[@Steven will put these non-functional requirements to the issues/tasks tab]
 
 # Initial Work Items
 ## User work items

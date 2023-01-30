@@ -20,8 +20,6 @@ Features and work items (Topic R1-2):
 * Create an API to access user/hardware set information in database
 * Encrypt user information
 
-[Steven will put these functional requirements to the issues/tasks tab]
-
 ## Non-Functional
 * Response time to user requests should be less than 2 seconds on average
 * System should be immediately intuitive to use

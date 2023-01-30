@@ -29,8 +29,6 @@ Features and work items (Topic R1-2):
 * System should be readily maintainable through effective usage of Git and co-working software
 * System downtime should be less than 1% for each production version release
 
-[@Steven will put these non-functional requirements to the issues/tasks tab]
-
 # Initial Work Items
 ## User work items
 * Want to be able to create new user accounts
@@ -55,7 +53,7 @@ Features and work items (Topic R1-2):
 * Use an API to receive user information from the database
 * Write a function to encrypt user passwords using Python
 
-[@Steven will put these initial work requirements to the issues/tasks tab]
+[January 30, 2023: @Steven completed an initial set of 13 issue/tasks on Github and further refinement will be done once further project specifications are known]
 
 High-level sketch (Topic R1-3):
 [@Ashwin work in progress]

@@ -54,7 +54,7 @@ Features and work items (Topic R1-2):
 [January 30, 2023: @Steven completed an initial set of 13 issue/tasks on Github and further refinement will be done once further project specifications are known]
 
 High-level sketch (Topic R1-3):
-[@Ashwin work in progress]
+[@Ashwin]
 <img width="714" alt="Screen Shot 2023-01-27 at 12 49 08 PM" src="https://user-images.githubusercontent.com/90935661/215169928-044161dc-41eb-4831-9bbb-74959560889d.png">
 
 This image above describes our Hardware as a Service (HaaS) project with a high-level overview filled in with specific details to this project, including what individual data will be collected.
